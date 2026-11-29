@@ -148,6 +148,60 @@ main {
     transition: transform 0.3s, top 0.3s 0.3s
 }
 
+/* ============================================HERO===================================== */
+
+.hero {
+    max-width: 700px;
+}
+.brow {
+}
+.brow__line {
+}
+.brow__text {
+    font-family: "Press Start 2P", system-ui;
+    color: var(--context-green);
+    font-size: 8px;
+}
+.main-title {
+    font-family: "Press Start 2P", system-ui;
+    font-size: 80px;
+    color: var(--white);
+}
+.main-title__color {
+    color: var(--context-green);
+}
+.hero__description {
+    font-family: "Manrope", sans-serif;
+    color: var(--text-grey);
+    font-size: 17px;
+}
+.hero__wrapper-button {
+}
+.info-link {
+    text-decoration: none;
+}
+.info-link__text {
+    font-family: "Press Start 2P", system-ui;
+    font-size: 9px;
+    color: var(--dark);
+}
+.info-link__icon {
+}
+.resource-link {
+    text-decoration: none;
+    color: var(--text-grey);
+}
+.short-info {
+}
+.short-info__list {
+}
+.short-info__itom {
+}
+.short-info__title {
+}
+.short-info__text {
+}
+
 @media(max-width:768px) {
     .menu {
         position: absolute;
