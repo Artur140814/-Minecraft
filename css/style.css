@@ -152,8 +152,11 @@ main {
 
 .hero {
     max-width: 700px;
+    padding-top: 80px;
+    padding-left: 120px;
 }
 .brow {
+    margin-bottom: 30px;
 }
 .brow__line {
 }
@@ -166,6 +169,7 @@ main {
     font-family: "Press Start 2P", system-ui;
     font-size: 80px;
     color: var(--white);
+    margin-bottom: 26px;
 }
 .main-title__color {
     color: var(--context-green);
@@ -174,6 +178,7 @@ main {
     font-family: "Manrope", sans-serif;
     color: var(--text-grey);
     font-size: 17px;
+    margin-bottom: 35px;
 }
 .hero__wrapper-button {
 }
@@ -194,12 +199,20 @@ main {
 .short-info {
 }
 .short-info__list {
+    display: flex;
+    gap: 60px;
 }
 .short-info__itom {
 }
 .short-info__title {
+    font-family: "Press Start 2P", system-ui;
+    color: var(--white);
+    font-size: 18px;
 }
 .short-info__text {
+    font-family: "Manrope", sans-serif;
+    color: var(--context-green);
+    font-size: 15px;
 }
 
 @media(max-width:768px) {
