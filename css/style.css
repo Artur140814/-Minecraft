@@ -153,8 +153,9 @@ main {
 
 .hero {
     display: flex;
-    padding-left: 120px;
+    padding: 0px 60px 30px 120px;
     align-items: center;
+    justify-content: space-between;
     height: 100vh;
     width: 100vw;
     background-repeat: no-repeat;
@@ -259,6 +260,21 @@ main {
     font-family: "Manrope", sans-serif;
     color: var(--context-green);
     font-size: 15px;
+}
+.brow--bokom {
+    flex-direction: column;
+    align-self: flex-end;
+}
+.brow__text--bokom {
+    writing-mode: vertical-rl;
+    font-family: "Press Start 2P", system-ui;
+    color:var(--grey-green);
+    font-size: 7px;
+}
+.brow__line--bokom {
+    writing-mode: vertical-rl;
+    height: 45px;
+    width: 1px;
 }
 
 @media(max-width:768px) {
