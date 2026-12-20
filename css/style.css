@@ -258,7 +258,7 @@ main {
 }
 .short-info__text {
     font-family: "Manrope", sans-serif;
-    color: var(--context-green);
+    color: #7f9670;
     font-size: 15px;
 }
 .brow--bokom {
@@ -268,7 +268,7 @@ main {
 .brow__text--bokom {
     writing-mode: vertical-rl;
     font-family: "Press Start 2P", system-ui;
-    color:var(--grey-green);
+    color:#818a80;
     font-size: 7px;
 }
 .brow__line--bokom {
@@ -277,7 +277,24 @@ main {
     width: 1px;
 }
 
-@media(max-width:768px) {
+/* =========================================HERO============================================ */
+
+@media(max-width: 1024px) {
+    .main-title {
+        font-size: 70px;
+    }
+    .hero__text {
+        max-width: 650px;
+    }
+    .hero {
+        padding: 0px 60px 30px 90px;
+    }
+    .hero__description {
+        font-size: 16px;
+    }
+}
+
+@media(max-width: 768px) {
     .menu {
         position: absolute;
         top: 0;
@@ -355,6 +372,64 @@ main {
         background-color: transparent;
         transition: background-color 0.3s 0s;
     }
+    .hero__text {
+        max-width: 500px;
+    }
+    .main-title {
+        font-size: 55px;
+    }
+    .hero__description {
+        font-size: 15px;
+    }
+    .hero {
+        padding: 0px 20px 30px 60px;
+    }
 }
 
+@media(max-width: 600px) {
+    .main-title {
+        font-size: 45px;
+    }
+    .hero__text {
+        max-width: 400px;
+    }
+    .hero {
+        padding: 0px 10px 30px 45px;
+    }
+    .hero__description {
+        font-size: 14px;
+    }
+    .short-info__title {
+        font-size: 16px;
+    }
+    .short-info__text {
+        font-size: 14px;
+    }
+}
 
+@media(max-width: 425px) {
+    .main-title {
+        font-size: 35px;
+    }
+    .hero__text {
+        max-width: 300px;
+    }
+    .hero {
+        padding: 0px 10px 30px 30px;
+    }
+    .hero__description {
+        font-size: 13px;
+    }
+    .resource-link {
+        font-size: 14px;
+    }
+    .info-link {
+        font-size: 14px;
+        padding: 7px 8px;
+        gap: 5px;
+        justify-content: space-between;
+    }
+    .hero__wrapper-button {
+        gap: 20px;
+    }
+}
