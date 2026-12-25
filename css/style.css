@@ -432,4 +432,13 @@ main {
     .hero__wrapper-button {
         gap: 20px;
     }
+    .info-link__text {
+        font-size: 8px;
+    }
+    .resource-link__text {
+        font-size: 12px;
+    }
+    .header {
+        padding: 23px 30px;
+    }
 }
