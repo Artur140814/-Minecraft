@@ -279,6 +279,24 @@ main {
 
 /* =========================================HERO============================================ */
 
+/* =======================================description======================================== */
+
+.description {
+}
+.counter {
+}
+.description__content {
+}
+.section-title {
+}
+.description__text-wraper {
+}
+.small-description {
+}
+
+/* =======================================description======================================== */
+
+
 @media(max-width: 1024px) {
     .main-title {
         font-size: 70px;
