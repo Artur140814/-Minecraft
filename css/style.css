@@ -282,16 +282,37 @@ main {
 /* =======================================description======================================== */
 
 .description {
+    height: 460px;
+    padding: 105px 166px;
+    display: flex;
+    gap: 280px;
 }
 .counter {
+    font-family: "Press Start 2P", system-ui;
+    font-size: 8px;
+    color: var(--context-green);
+    margin: 100px 0px;
+    display: flex;
+    align-items: center;
 }
 .description__content {
+    max-width: 1000px;
+    width: 100%;
 }
 .section-title {
+    font-family: "Press Start 2P", system-ui;
+    color: var(--white);
+    font-size: 41px;
+}
+.section-title__color {
+    color: var(--context-green);
 }
 .description__text-wraper {
 }
 .small-description {
+    font-family: "Manrope", sans-serif;
+    color: var(--grey-green);
+    font-size: 14px;
 }
 
 /* =======================================description======================================== */
